@@ -1,23 +1,41 @@
+![SENTINEL — LOCAL MOTION PERCEPTION](assets/header.svg)
+
 # SENTINEL
 
-**Local camera motion detection** · Engineering Labs / JVP
+An OpenCV webcam prototype using adaptive background subtraction, morphology and contour area filtering to identify moving regions.
 
-## Overview
+**Stack:** Python / OpenCV · **Stage:** Educational prototype · **Origin:** AI-assisted engineering lab
 
-Local camera motion detection. This is a small educational prototype developed with AI assistance; it is not a production-certified system.
+## Architecture
+
+```text
+Camera → foreground mask → regions
+```
 
 ## Quick start
 
-Clone this repository and enter its directory.
+```bash
+git clone https://github.com/JVP11/sentinel-vision.git
+cd sentinel-vision
+```
 
-Install dependencies: `pip install -r requirements.txt`.
+```bash
+python -m pip install -r requirements.txt
+python sentinel.py
+```
 
-Run: `python sentinel.py`.
+## Expected behavior
 
-## Scope
+Press Q to quit. Bounding boxes indicate candidate motion, not object classes or identities.
 
-Entry point: `sentinel.py`. Requires a local webcam and desktop display. Press Q to exit. No footage is stored.
+## Constraints & validation
 
-## Status
+Requires a webcam and desktop display. Lighting changes and camera motion may trigger false positives. No footage is saved. Runtime validation is not yet recorded. Header graphics illustrate concepts, not measured outputs.
 
-Initial prototype. Runtime validation and expanded tests are pending.
+## Next steps
+
+Add reproducible tests, measured performance and an independently reviewed demonstration before claiming production readiness.
+
+---
+
+[JVP / Engineering portfolio](https://github.com/JVP11)
