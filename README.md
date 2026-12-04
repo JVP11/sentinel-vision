@@ -40,6 +40,10 @@ Mocked camera failure and stream cleanup; not a real webcam test.
 
 Run locally: `python -m unittest discover -v`.
 
+## Offline analytics
+
+Run `python analyze_video.py sample.mp4 --min-area 700` on footage you own or have permission to analyze. It outputs frame count, moving-region count and measured processing FPS as JSON. The first 30 frames warm up the background model. This is motion-region analytics, not semantic object recognition, identity tracking or a validated accuracy benchmark.
+
 ## Next steps
 
 Add measured performance and an independently reviewed demonstration before claiming production readiness.
