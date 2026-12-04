@@ -30,11 +30,19 @@ Press Q to quit. Bounding boxes indicate candidate motion, not object classes or
 
 ## Constraints & validation
 
-Requires a webcam and desktop display. Lighting changes and camera motion may trigger false positives. No footage is saved. Runtime validation is not yet recorded. Header graphics illustrate concepts, not measured outputs.
+Requires a webcam and desktop display. Lighting changes and camera motion may trigger false positives. No footage is saved. See the verification section for automated checks; full runtime validation is not recorded. Header graphics illustrate concepts, not measured outputs.
+
+## Verification
+
+[![Verify](https://github.com/JVP11/sentinel-vision/actions/workflows/verify.yml/badge.svg)](https://github.com/JVP11/sentinel-vision/actions/workflows/verify.yml)
+
+Mocked camera failure and stream cleanup; not a real webcam test.
+
+Run locally: `python -m unittest discover -v`.
 
 ## Next steps
 
-Add reproducible tests, measured performance and an independently reviewed demonstration before claiming production readiness.
+Add measured performance and an independently reviewed demonstration before claiming production readiness.
 
 ---
 
