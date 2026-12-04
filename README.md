@@ -51,3 +51,9 @@ Add measured performance and an independently reviewed demonstration before clai
 ---
 
 [JVP / Engineering portfolio](https://github.com/JVP11)
+
+## NVIDIA acceleration benchmark
+
+Use a compatible ONNX Runtime installation for the target platform and a local authorized single-input float32 ONNX model. CPU environments can install onnxruntime; CUDA and TensorRT require platform-compatible GPU builds and their matching runtime libraries. Do not install conflicting CPU/GPU packages in the same environment.
+
+Run `python benchmark_inference.py model.onnx --backend cpu --shape 1 3 224 224`; select cuda or tensorrt when supported. The tool reports median/p95 session latency on seeded synthetic input and inspects ONNX Runtime profiling events for observed execution providers. It fails if the requested provider was not observed; mixed-provider graphs are reported explicitly. Profiling overhead is included. It does not measure camera end-to-end latency or model accuracy. GPU execution has not been validated on target hardware.
